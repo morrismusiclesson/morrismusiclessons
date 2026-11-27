@@ -1,28 +1,19 @@
 {
   "name": "Morris Music Lessons",
-  "url": "https://morrismusiclessons.com",
   "teacher": "Kyle Morris",
-  "email": "[TODO: your email]",
-  "phone": "",
-  "city": "Peoria",
-  "region": "AZ",
+  "email": "kyle@morrismusicstudio.com",
+  "lessonLocation": "I currently offer lessons at your residence.",
   "serviceArea": "Peoria, Glendale, Surprise, and the northwest Valley",
-  "lessonLocation": "[TODO: where lessons happen, e.g. my home studio near Lake Pleasant Pkwy & Happy Valley, or in your home]",
-  "priceRange": "$$",
-  "formAccessKey": "92cd0d93-2f2f-4883-a502-bfa7f2fd57fd",
-
   "seo": {
     "title": "Piano Lessons in Peoria, AZ | Theory & Ear Training | Morris Music Lessons",
     "description": "Private piano lessons in Peoria, AZ for students ages 10 to adult. Learn to play, read, and understand music, with real music theory and ear training built into every lesson."
   },
-
   "hero": {
-    "eyebrow": "Private piano lessons · Peoria, AZ",
+    "eyebrow": "Private piano lessons in Peoria, AZ",
     "heading": "Don't just play the notes. Understand the music.",
     "subheading": "Piano lessons for students ages 10 to adult, built around real music theory and ear training, so you can read it, hear it, and make it your own.",
     "cta": "Book a trial lesson"
   },
-
   "pillars": [
     {
       "title": "Play",
@@ -37,7 +28,6 @@
       "text": "Ear training from day one. Pick out melodies, figure out chords by ear, and play without always needing sheet music."
     }
   ],
-
   "audience": {
     "heading": "Who lessons are for",
     "intro": "I teach students ages 10 and up: old enough to be curious about how music works, not just which key comes next.",
@@ -49,25 +39,28 @@
       "Songwriters who want to understand the chords they're using"
     ]
   },
-
   "lessons": {
     "heading": "Lessons & rates",
     "intro": "Weekly private lessons, one on one. Every lesson includes playing, theory, and ear training, weighted toward what you want to do.",
     "options": [
-      { "length": "30 minutes", "price": "[TODO: price]", "note": "Good for younger beginners" },
-      { "length": "45 minutes", "price": "[TODO: price]", "note": "Most popular" },
-      { "length": "60 minutes", "price": "[TODO: price]", "note": "Intermediate & advanced" }
+      {
+        "length": "45 minutes",
+        "price": "$50/lesson",
+        "note": "Most popular"
+      },
+      {
+        "length": "60 minutes",
+        "price": "$75/lesson",
+        "note": "Intermediate & advanced"
+      }
     ],
     "footnote": "Billed monthly. [TODO: your cancellation / makeup policy in one sentence.]"
   },
-
   "about": {
     "heading": "About your teacher",
     "body": "Hi, I'm Kyle. [TODO: two or three sentences: your background, how long you've played and taught, and why theory and ear training matter to you.] I teach the way I wish I'd been taught: understanding first, so practice actually makes sense.",
-    "photo": "",
     "photoAlt": "Kyle Morris at the piano"
   },
-
   "faq": [
     {
       "q": "What ages do you teach?",
@@ -75,7 +68,7 @@
     },
     {
       "q": "Do I need a piano at home?",
-      "a": "You need something to practice on. An acoustic piano is ideal, but a digital piano or keyboard with 88 weighted keys works well. I'm happy to help you choose one."
+      "a": "You need something to practice on. An acoustic piano or digital piano with weighted keys is ideal, but any keyboard will be sufficient to begin. I'm happy to help you choose one."
     },
     {
       "q": "I'm an adult beginner. Is it too late?",
@@ -94,10 +87,9 @@
       "a": "Send a message using the form below. We'll set up a trial lesson to meet, talk about your goals, and find a weekly time that works."
     }
   ],
-
   "contact": {
     "heading": "Book a trial lesson",
-    "intro": "Tell me a little about the student and what you're hoping for. I'll get back to you within a day or two.",
+    "intro": "Tell me a little about yourself or your student and what you're hoping for. I'll get back to you within a day or two.",
     "success": "Thanks! Your message is on its way. I'll be in touch soon."
   }
 }
