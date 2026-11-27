@@ -1,0 +1,85 @@
+# Pages CMS (pagescms.org): sign in with GitHub, open this repo, and edit
+# the site's text in a form instead of in JSON. Saving commits to GitHub,
+# which triggers a Cloudflare rebuild (about a minute).
+media:
+  input: src/images
+  output: /images
+
+content:
+  - name: site
+    label: Website content
+    type: file
+    path: src/_data/site.json
+    format: json
+    fields:
+      - { name: name, label: Business name, type: string }
+      - { name: teacher, label: Teacher name, type: string }
+      - { name: email, label: Email, type: string }
+      - { name: phone, label: Phone (optional), type: string }
+      - { name: lessonLocation, label: Where lessons happen, type: string }
+      - { name: serviceArea, label: Areas served, type: string }
+      - name: seo
+        label: Search engine title & description
+        type: object
+        fields:
+          - { name: title, label: Page title (about 60 characters), type: string }
+          - { name: description, label: Meta description (about 155 characters), type: text }
+      - name: hero
+        label: Top of page
+        type: object
+        fields:
+          - { name: eyebrow, label: Small label, type: string }
+          - { name: heading, label: Headline, type: string }
+          - { name: subheading, label: Subheadline, type: text }
+          - { name: cta, label: Button text, type: string }
+      - name: pillars
+        label: Approach (three skills)
+        type: object
+        list: true
+        fields:
+          - { name: title, type: string }
+          - { name: text, type: text }
+      - name: audience
+        label: Who lessons are for
+        type: object
+        fields:
+          - { name: heading, type: string }
+          - { name: intro, type: text }
+          - { name: items, label: Bullet points, type: string, list: true }
+      - name: lessons
+        label: Lessons & rates
+        type: object
+        fields:
+          - { name: heading, type: string }
+          - { name: intro, type: text }
+          - name: options
+            label: Lesson options
+            type: object
+            list: true
+            fields:
+              - { name: length, type: string }
+              - { name: price, type: string }
+              - { name: note, type: string }
+          - { name: footnote, label: Billing / policy note, type: text }
+      - name: about
+        label: About
+        type: object
+        fields:
+          - { name: heading, type: string }
+          - { name: body, type: text }
+          - { name: photo, label: Photo, type: image }
+          - { name: photoAlt, label: Photo description (for accessibility), type: string }
+      - name: faq
+        label: FAQ
+        type: object
+        list: true
+        fields:
+          - { name: q, label: Question, type: string }
+          - { name: a, label: Answer, type: text }
+      - name: contact
+        label: Contact section
+        type: object
+        fields:
+          - { name: heading, type: string }
+          - { name: intro, type: text }
+          - { name: success, label: Thank-you message, type: text }

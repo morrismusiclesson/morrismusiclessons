@@ -1,0 +1,173 @@
+---
+layout: base.njk
+---
+{%- set s = site -%}
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">{{ s.hero.eyebrow }}</p>
+      <h1>{{ s.hero.heading }}</h1>
+      <p class="lede">{{ s.hero.subheading }}</p>
+      <div class="hero-actions">
+        <a class="btn" href="#contact">{{ s.hero.cta }}</a>
+        <a class="link-arrow" href="#approach">How lessons work <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <figure class="hero-art" aria-hidden="true">
+      {# A staff with a rising melody: decorative, pure SVG, no image request #}
+      <svg viewBox="0 0 400 300">
+        <g stroke="currentColor" stroke-width="1.5" opacity=".35">
+          <line x1="0" y1="90" x2="400" y2="90"/><line x1="0" y1="115" x2="400" y2="115"/>
+          <line x1="0" y1="140" x2="400" y2="140"/><line x1="0" y1="165" x2="400" y2="165"/>
+          <line x1="0" y1="190" x2="400" y2="190"/>
+        </g>
+        <g class="notes" fill="currentColor">
+          <ellipse cx="70" cy="190" rx="13" ry="9.5" transform="rotate(-20 70 190)"/><rect x="81" y="120" width="2.5" height="70"/>
+          <ellipse cx="140" cy="165" rx="13" ry="9.5" transform="rotate(-20 140 165)"/><rect x="151" y="95" width="2.5" height="70"/>
+          <ellipse cx="210" cy="140" rx="13" ry="9.5" transform="rotate(-20 210 140)"/><rect x="221" y="70" width="2.5" height="70"/>
+          <ellipse cx="280" cy="115" rx="13" ry="9.5" transform="rotate(-20 280 115)"/><rect x="291" y="45" width="2.5" height="70"/>
+          <ellipse cx="350" cy="90" rx="13" ry="9.5" transform="rotate(-20 350 90)"/><rect x="361" y="20" width="2.5" height="70"/>
+        </g>
+        <g class="intervals" font-family="var(--serif)" font-style="italic" font-size="18" fill="currentColor" opacity=".7">
+          <text x="96" y="230">M3</text><text x="168" y="230">P4</text><text x="238" y="230">P5</text><text x="306" y="230">8ve</text>
+        </g>
+      </svg>
+    </figure>
+  </div>
+</section>
+
+<section id="approach" class="section">
+  <div class="wrap">
+    <p class="eyebrow">The approach</p>
+    <h2>Three skills, every lesson</h2>
+    <div class="pillars">
+      {% for p in s.pillars %}
+      <article class="pillar">
+        <span class="pillar-num">0{{ loop.index }}</span>
+        <h3>{{ p.title }}</h3>
+        <p>{{ p.text }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Students</p>
+      <h2>{{ s.audience.heading }}</h2>
+      <p>{{ s.audience.intro }}</p>
+    </div>
+    <ul class="checklist">
+      {% for item in s.audience.items %}<li>{{ item }}</li>{% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section id="lessons" class="section">
+  <div class="wrap">
+    <p class="eyebrow">Lessons</p>
+    <h2>{{ s.lessons.heading }}</h2>
+    <p class="section-intro">{{ s.lessons.intro }}</p>
+    <div class="rates">
+      {% for o in s.lessons.options %}
+      <div class="rate">
+        <p class="rate-length">{{ o.length }}</p>
+        <p class="rate-price">{{ o.price }}<span>/lesson</span></p>
+        <p class="rate-note">{{ o.note }}</p>
+      </div>
+      {% endfor %}
+    </div>
+    <p class="small">{{ s.lessons.footnote }} Lessons take place at {{ s.lessonLocation }}.</p>
+  </div>
+</section>
+
+<section id="about" class="section section-tint">
+  <div class="wrap split about">
+    {% if s.about.photo %}
+    <img class="about-photo" src="{{ s.about.photo }}" alt="{{ s.about.photoAlt }}" width="480" height="560" loading="lazy" decoding="async">
+    {% endif %}
+    <div>
+      <p class="eyebrow">About</p>
+      <h2>{{ s.about.heading }}</h2>
+      <p>{{ s.about.body }}</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="section">
+  <div class="wrap narrow">
+    <p class="eyebrow">FAQ</p>
+    <h2>Common questions</h2>
+    <div class="faq">
+      {% for f in s.faq %}
+      <details{% if loop.first %} open{% endif %}>
+        <summary>{{ f.q }}</summary>
+        <p>{{ f.a }}</p>
+      </details>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section section-dark">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2>{{ s.contact.heading }}</h2>
+      <p>{{ s.contact.intro }}</p>
+      {% if s.email %}<p>Or email <a href="mailto:{{ s.email }}">{{ s.email }}</a>{% if s.phone %} · {{ s.phone }}{% endif %}</p>{% endif %}
+    </div>
+    <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="{{ s.formAccessKey }}">
+      <input type="hidden" name="subject" value="New lesson inquiry from {{ s.url }}">
+      <input type="hidden" name="redirect" value="{{ s.url }}/thanks/">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Email<input type="email" name="email" required autocomplete="email"></label>
+      <label>Phone <span class="optional">(optional)</span><input type="tel" name="phone" autocomplete="tel"></label>
+      <label>Student's age
+        <select name="student_age" required>
+          <option value="">Choose one</option>
+          <option>10–12</option><option>13–17</option><option>Adult</option>
+        </select>
+      </label>
+      <label>What are you hoping to learn?<textarea name="message" rows="4" required></textarea></label>
+      <button class="btn" type="submit">Send message</button>
+    </form>
+  </div>
+</section>
+
+{# Structured data for search engines and AI answer engines, built from the same site.json #}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["LocalBusiness", "EducationalOrganization"],
+      "@id": "{{ s.url }}/#business",
+      "name": {{ s.name | json | safe }},
+      "url": {{ s.url | json | safe }},
+      "description": {{ s.seo.description | json | safe }},
+      "image": "{{ s.url }}/images/og.png",
+      {% if s.email and "TODO" not in s.email %}"email": {{ s.email | json | safe }},{% endif %}
+      {% if s.phone %}"telephone": {{ s.phone | json | safe }},{% endif %}
+      "priceRange": {{ s.priceRange | json | safe }},
+      "address": { "@type": "PostalAddress", "addressLocality": {{ s.city | json | safe }}, "addressRegion": {{ s.region | json | safe }}, "addressCountry": "US" },
+      "areaServed": [{"@type": "City", "name": "Peoria, AZ"}, {"@type": "City", "name": "Glendale, AZ"}, {"@type": "City", "name": "Surprise, AZ"}],
+      "founder": { "@type": "Person", "name": {{ s.teacher | json | safe }}, "jobTitle": "Piano teacher" },
+      "knowsAbout": ["Piano", "Music theory", "Ear training", "Improvisation", "Sight-reading"],
+      "audience": { "@type": "PeopleAudience", "suggestedMinAge": 10 }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "{{ s.url }}/#faq",
+      "mainEntity": [
+        {% for f in s.faq %}{ "@type": "Question", "name": {{ f.q | json | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | json | safe }} } }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ]
+    }
+  ]
+}
+</script>

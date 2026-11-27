@@ -1,0 +1,21 @@
+{
+  "name": "morrismusiclessons",
+  "version": "1.0.0",
+  "description": "Landing page for Morris Music Lessons (morrismusiclessons.com)",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy",
+    "deploy": "eleventy && wrangler deploy"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "@fontsource-variable/fraunces": "^5.3.0",
+    "@fontsource-variable/inter": "^5.3.0",
+    "wrangler": "^4.169.0"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}

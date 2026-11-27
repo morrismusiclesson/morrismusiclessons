@@ -1,0 +1,103 @@
+{
+  "name": "Morris Music Lessons",
+  "url": "https://morrismusiclessons.com",
+  "teacher": "Kyle Morris",
+  "email": "[TODO: your email]",
+  "phone": "",
+  "city": "Peoria",
+  "region": "AZ",
+  "serviceArea": "Peoria, Glendale, Surprise, and the northwest Valley",
+  "lessonLocation": "[TODO: where lessons happen, e.g. my home studio near Lake Pleasant Pkwy & Happy Valley, or in your home]",
+  "priceRange": "$$",
+  "formAccessKey": "[TODO: Web3Forms access key]",
+
+  "seo": {
+    "title": "Piano Lessons in Peoria, AZ | Theory & Ear Training | Morris Music Lessons",
+    "description": "Private piano lessons in Peoria, AZ for students ages 10 to adult. Learn to play, read, and understand music, with real music theory and ear training built into every lesson."
+  },
+
+  "hero": {
+    "eyebrow": "Private piano lessons · Peoria, AZ",
+    "heading": "Don't just play the notes. Understand the music.",
+    "subheading": "Piano lessons for students ages 10 to adult, built around real music theory and ear training, so you can read it, hear it, and make it your own.",
+    "cta": "Book a trial lesson"
+  },
+
+  "pillars": [
+    {
+      "title": "Play",
+      "text": "Solid technique and repertoire you actually want to play, from classical to pop to worship, at your pace."
+    },
+    {
+      "title": "Understand",
+      "text": "Music theory taught as a toolkit, not a worksheet: chords, keys, and form, so you know why the music works."
+    },
+    {
+      "title": "Hear",
+      "text": "Ear training from day one. Pick out melodies, figure out chords by ear, and play without always needing sheet music."
+    }
+  ],
+
+  "audience": {
+    "heading": "Who lessons are for",
+    "intro": "I teach students ages 10 and up: old enough to be curious about how music works, not just which key comes next.",
+    "items": [
+      "Preteens and teens ready for more than method books",
+      "Adults starting from zero, or coming back after years away",
+      "Players who want to play by ear, improvise, or accompany singers",
+      "Students preparing for school ensembles, auditions, or theory exams",
+      "Songwriters who want to understand the chords they're using"
+    ]
+  },
+
+  "lessons": {
+    "heading": "Lessons & rates",
+    "intro": "Weekly private lessons, one on one. Every lesson includes playing, theory, and ear training, weighted toward what you want to do.",
+    "options": [
+      { "length": "30 minutes", "price": "[TODO: price]", "note": "Good for younger beginners" },
+      { "length": "45 minutes", "price": "[TODO: price]", "note": "Most popular" },
+      { "length": "60 minutes", "price": "[TODO: price]", "note": "Intermediate & advanced" }
+    ],
+    "footnote": "Billed monthly. [TODO: your cancellation / makeup policy in one sentence.]"
+  },
+
+  "about": {
+    "heading": "About your teacher",
+    "body": "Hi, I'm Kyle. [TODO: two or three sentences: your background, how long you've played and taught, and why theory and ear training matter to you.] I teach the way I wish I'd been taught: understanding first, so practice actually makes sense.",
+    "photo": "",
+    "photoAlt": "Kyle Morris at the piano"
+  },
+
+  "faq": [
+    {
+      "q": "What ages do you teach?",
+      "a": "Students ages 10 through adult. Around 10 is when most students are ready to connect what they play to how music works, which is where my lessons shine."
+    },
+    {
+      "q": "Do I need a piano at home?",
+      "a": "You need something to practice on. An acoustic piano is ideal, but a digital piano or keyboard with 88 weighted keys works well. I'm happy to help you choose one."
+    },
+    {
+      "q": "I'm an adult beginner. Is it too late?",
+      "a": "Not at all. Adults often progress quickly because they understand theory concepts faster. Plenty of my students start in their 30s, 40s, and beyond."
+    },
+    {
+      "q": "What is ear training, and why does it matter?",
+      "a": "Ear training teaches you to recognize intervals, chords, and melodies by sound. It's what lets musicians play by ear, learn songs quickly, and improvise. Most lesson programs skip it; I build it into every lesson."
+    },
+    {
+      "q": "Do you teach classical or popular music?",
+      "a": "Both. We'll build a foundation with whatever style motivates you, whether that's classical, pop, jazz, film music, or worship, and theory ties it all together."
+    },
+    {
+      "q": "How do I get started?",
+      "a": "Send a message using the form below. We'll set up a trial lesson to meet, talk about your goals, and find a weekly time that works."
+    }
+  ],
+
+  "contact": {
+    "heading": "Book a trial lesson",
+    "intro": "Tell me a little about the student and what you're hoping for. I'll get back to you within a day or two.",
+    "success": "Thanks! Your message is on its way. I'll be in touch soon."
+  }
+}
