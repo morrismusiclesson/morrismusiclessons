@@ -45,12 +45,12 @@
     "options": [
       {
         "length": "45 minutes",
-        "price": "$50/lesson",
+        "price": "$50",
         "note": "Most popular"
       },
       {
         "length": "60 minutes",
-        "price": "$75/lesson",
+        "price": "$75",
         "note": "Intermediate & advanced"
       }
     ],
