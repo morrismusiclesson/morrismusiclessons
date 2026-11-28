@@ -1,4 +1,9 @@
 {
+  "url": "https://morrismusiclessons.com",
+  "city": "Peoria",
+  "region": "AZ",
+  "priceRange": "$$",
+  "formAccessKey": "your-web3forms-key",
   "name": "Morris Music Lessons",
   "teacher": "Kyle Morris",
   "email": "kyle@morrismusiclessons.com",

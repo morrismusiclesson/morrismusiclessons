@@ -18,6 +18,11 @@ content:
       - { name: phone, label: Phone (optional), type: string }
       - { name: lessonLocation, label: Where lessons happen, type: string }
       - { name: serviceArea, label: Areas served, type: string }
+      - { name: url, label: Site URL (don't change), type: string }
+      - { name: city, type: string }
+      - { name: region, label: State, type: string }
+      - { name: priceRange, label: Price range symbol, type: string }
+      - { name: formAccessKey, label: Web3Forms access key, type: string }
       - name: seo
         label: Search engine title & description
         type: object
