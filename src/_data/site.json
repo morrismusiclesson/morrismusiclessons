@@ -63,9 +63,10 @@
     "footnote": "Billed monthly. [TODO: your cancellation / makeup policy in one sentence.] "
   },
   "about": {
-    "heading": "About your teacher",
-    "body": "Hi, I'm Kyle. [TODO: two or three sentences: your background, how long you've played and taught, and why theory and ear training matter to you.] I teach the way I wish I'd been taught: understanding first, so practice actually makes sense.",
-    "photoAlt": "Kyle Morris at the piano"
+    "heading": "Meet Kyle",
+    "body": "I started taking piano lessons in third grade. I still remember going to my teacher's house week after week, working my way through the colored books and practicing for the recitals twice a year. When I was 12, someone at my church asked if I wanted to play on the music team. I guess I said yes, and that's when I started learning how music really works: chords, intervals, playing by ear. It was so much fun, and it changed the way I played. I've played on a church music team ever since, and today my wife and I lead the music ministry at a local church.\n\nI've been teaching for over a decade now and have worked with dozens of students. More than anything, I want them to become independent musicians who love to play, and I want lessons to be a joyful part of their week, not a stressful one.",
+    "photo": "/images/10102023k&k.jpeg",
+    "photoAlt": "Kyle Morris smiling with his wife."
   },
   "faq": [
     {
