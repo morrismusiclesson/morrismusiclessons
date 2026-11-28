@@ -1,14 +1,14 @@
 {
-  "url": "https://morrismusiclessons.com",
-  "city": "Peoria",
-  "region": "AZ",
-  "priceRange": "$$",
-  "formAccessKey": "your-web3forms-key",
   "name": "Morris Music Lessons",
   "teacher": "Kyle Morris",
   "email": "kyle@morrismusiclessons.com",
   "lessonLocation": "I currently offer lessons at your residence.",
   "serviceArea": "Peoria, Glendale, Surprise, and the northwest Valley",
+  "url": "https://morrismusiclessons.com",
+  "city": "Peoria",
+  "region": "AZ",
+  "priceRange": "$$",
+  "formAccessKey": "92cd0d93-2f2f-4883-a502-bfa7f2fd57fd",
   "seo": {
     "title": "Piano Lessons in Peoria, AZ | Theory & Ear Training | Morris Music Lessons",
     "description": "Private piano lessons in Peoria, AZ for students ages 10 to adult. Learn to play, read, and understand music, with real music theory and ear training built into every lesson."
