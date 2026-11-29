@@ -7,8 +7,7 @@ export default function (eleventyConfig) {
   // Self-hosted fonts (no Google Fonts request = faster + more private)
   const fonts = "node_modules/@fontsource-variable";
   eleventyConfig.addPassthroughCopy({
-    [`${fonts}/fraunces/files/fraunces-latin-wght-normal.woff2`]: "fonts/fraunces.woff2",
-    [`${fonts}/fraunces/files/fraunces-latin-wght-italic.woff2`]: "fonts/fraunces-italic.woff2",
+    [`${fonts}/outfit/files/outfit-latin-wght-normal.woff2`]: "fonts/outfit.woff2",
     [`${fonts}/inter/files/inter-latin-wght-normal.woff2`]: "fonts/inter.woff2",
   });
 
