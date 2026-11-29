@@ -60,7 +60,7 @@
         "note": "Intermediate & advanced"
       }
     ],
-    "footnote": "Billed monthly. [TODO: your cancellation / makeup policy in one sentence.] "
+    "footnote": "Billed monthly by the number of lessons in the month; invoices go out on the 20th and payment is due on the 1st."
   },
   "about": {
     "heading": "Meet Kyle",
@@ -98,5 +98,47 @@
     "heading": "Book a trial lesson",
     "intro": "Tell me a little about yourself or your student and what you're hoping for. I'll get back to you within a day or two.",
     "success": "Thanks! Your message is on its way. I'll be in touch soon."
+  },
+  "policies": {
+    "title": "Studio policies",
+    "intro": "The fine print, in plain language. If something here doesn't fit your family's situation, just ask.",
+    "sections": [
+      {
+        "heading": "Lessons",
+        "body": "Lessons are weekly and one on one, in your home. Your lesson keeps the same day and time each week."
+      },
+      {
+        "heading": "Rates & billing",
+        "body": "Lessons are billed monthly, by the number of lessons in that month (usually 4, sometimes 5), at the per-lesson rates on the home page. Invoices go out on the 20th for the next month, and payment is due on the 1st.\n\nYou can pay by card or bank transfer, and autopay is available."
+      },
+      {
+        "heading": "Late payments",
+        "body": "There are no late fees. If payment hasn't arrived by the 7th, lessons pause until it does, and any lesson missed during the pause is credited on your next invoice.\n\nAfter 3 late payments within 12 months, I'll ask that autopay be turned on to continue lessons."
+      },
+      {
+        "heading": "Cancellations & makeups",
+        "body": "If you need to cancel, let me know at least 24 hours ahead and we'll schedule a makeup within two weeks, ideally the same week. Illness is always excused, even on short notice.\n\nYou can have up to 2 makeups per month. Lessons missed without notice, or not made up, aren't refunded."
+      },
+      {
+        "heading": "If I cancel",
+        "body": "I'll always offer a makeup. If we can't find a time that works, the lesson is credited on your next invoice."
+      },
+      {
+        "heading": "Holidays & the studio calendar",
+        "body": "There are no lessons Thanksgiving week, Christmas week, or New Year's week, and weeks off aren't billed. You'll get a studio calendar when you enroll that shows every week off, including my vacations."
+      },
+      {
+        "heading": "Summer",
+        "body": "Lessons continue weekly through the summer. From June through August, you can switch to every other week if that suits your family better. Just let me know by May 20."
+      },
+      {
+        "heading": "Stopping lessons",
+        "body": "To stop lessons, let me know by the 20th, before the next month's invoice goes out."
+      },
+      {
+        "heading": "Photos",
+        "body": "I only take or share photos of students with a parent's written permission."
+      }
+    ]
   }
 }

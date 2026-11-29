@@ -1,0 +1,23 @@
+---
+layout: base.njk
+title: Studio Policies | Morris Music Lessons
+description: Billing, makeups, cancellations, holidays, and summer schedules for Morris Music Lessons in Peoria, AZ.
+permalink: /policies/
+---
+{%- set p = site.policies -%}
+<section class="section page">
+  <div class="wrap narrow">
+    <p class="eyebrow">Policies</p>
+    <h1>{{ p.title }}</h1>
+    <p class="lede">{{ p.intro }}</p>
+    <div class="policy-list">
+      {% for sec in p.sections %}
+      <section class="policy">
+        <h2>{{ sec.heading }}</h2>
+        {% for para in sec.body.split("\n\n") %}<p>{{ para }}</p>{% endfor %}
+      </section>
+      {% endfor %}
+    </div>
+    <p class="policy-cta">Questions? <a href="/#contact">Get in touch</a>.</p>
+  </div>
+</section>
