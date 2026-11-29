@@ -20,6 +20,7 @@ content:
       - { name: serviceArea, label: Areas served, type: string }
       - { name: url, label: Site URL (don't change), type: string }
       - { name: city, type: string }
+      - { name: state, label: State (spelled out, for page text), type: string }
       - { name: region, label: State, type: string }
       - { name: priceRange, label: Price range symbol, type: string }
       - { name: formAccessKey, label: Web3Forms access key, type: string }
