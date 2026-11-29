@@ -91,7 +91,7 @@ layout: base.njk
     <div>
       <p class="eyebrow">About</p>
       <h2>{{ s.about.heading }}</h2>
-      <p>{{ s.about.body }}</p>
+{% for para in s.about.body.split("\n\n") %}<p>{{ para }}</p>{% endfor %}
     </div>
   </div>
 </section>
