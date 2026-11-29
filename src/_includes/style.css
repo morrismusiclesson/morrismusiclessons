@@ -50,11 +50,11 @@ p { margin: 0 0 1em; }
 .site-header { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 68px; }
 .brand { display: flex; align-items: center; gap: .6rem; color: var(--ink); text-decoration: none; font: 600 1.15rem var(--serif); }
-.brand-mark { width: 28px; height: 28px; color: var(--accent); }
+.brand-logo { height: 32px; width: auto; display: block; }
 nav { display: flex; align-items: center; gap: 1.5rem; }
 nav a:not(.btn) { color: var(--ink); text-decoration: none; font-weight: 500; font-size: .95rem; }
 nav a:not(.btn):hover { color: var(--accent); }
-@media (max-width: 720px) { nav a:not(.btn) { display: none; } .brand span { font-size: 1.05rem; } }
+@media (max-width: 720px) { nav a:not(.btn) { display: none; } .brand-logo { height: 28px; } }
 
 /* Hero */
 .hero { padding: clamp(3rem, 8vw, 6rem) 0 clamp(3rem, 7vw, 5rem); overflow: hidden; }
